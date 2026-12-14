@@ -1,5 +1,5 @@
 // 앱 내용을 바꾼 뒤에는 아래 버전 숫자를 올려 주세요 (예: v2).
-const CACHE = "alphabet-blocks-v13";
+const CACHE = "alphabet-blocks-v15";
 const CORE = ["./", "./index.html", "./manifest.json",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
 
