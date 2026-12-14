@@ -1,0 +1,30 @@
+{
+  "name": "리틀지니어스 알파벳 블록",
+  "short_name": "리틀지니어스",
+  "description": "유치부·초등 파닉스, 주간 단어 4,000개와 단어 시험, 문법, 회화, 쓰기, 토론",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FAC000",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
